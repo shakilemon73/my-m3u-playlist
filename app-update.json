@@ -1,6 +1,21 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/shakilemon73/my-m3u-playlist/raw/refs/heads/main/releases/download/app-release.apk",
-  "releaseNotes": "Performance optimizations and UI fixes"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/shakilemon73/my-m3u-playlist/releases/latest/download/app-release.apk",
+  "releaseNotes": "Added backend-controlled broadcast brand watermark and improved playlist category preservation.",
+  "minRequiredVersionCode": 1,
+  "forceUpdate": false,
+  "watermark": {
+    "enabled": true,
+    "style": "BROADCAST_BUG",
+    "brandText": "PRO TV",
+    "brandAccent": "+",
+    "subText": "",
+    "position": "BOTTOM_RIGHT",
+    "opacity": 0.42,
+    "logoUrl": "",
+    "showOnMobile": true,
+    "showOnTv": true,
+    "antiBurnInShift": true
+  }
 }
