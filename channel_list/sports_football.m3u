@@ -1,4 +1,408 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-name="EXXEN SPOR 1 FHD" group-title="Sports & Football",EXXEN SPOR 1 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/618907.ts
+#EXTINF:-1 tvg-name="EXXEN SPOR 3 FHD" group-title="Sports & Football",EXXEN SPOR 3 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/618905.ts
+#EXTINF:-1 tvg-name="A SPOR FHD" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Sports & Football",A SPOR FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260095.ts
+#EXTINF:-1 tvg-name="A SPOR UHD" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Sports & Football",A SPOR UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260096.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 1 4K" tvg-logo="https://i.imgur.com/b4B4klB.png" group-title="Sports & Football",BEIN SPORT 1 4K
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1417011.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 1 FHD" tvg-logo="https://i.imgur.com/b4B4klB.png" group-title="Sports & Football",BEIN SPORT 1 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260072.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 1 HD" tvg-logo="https://i.imgur.com/b4B4klB.png" group-title="Sports & Football",BEIN SPORT 1 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/686360.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 1 UHD" tvg-logo="https://i.imgur.com/b4B4klB.png" group-title="Sports & Football",BEIN SPORT 1 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260080.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 1 UHD HEVC" tvg-logo="https://i.imgur.com/b4B4klB.png" group-title="Sports & Football",BEIN SPORT 1 UHD HEVC
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260073.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 2 UHD" tvg-logo="https://i.imgur.com/BmJOHDc.png" group-title="Sports & Football",BEIN SPORT 2 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260081.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 2 UHD HEVC" tvg-logo="https://i.imgur.com/BmJOHDc.png" group-title="Sports & Football",BEIN SPORT 2 UHD HEVC
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260074.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 2 UHD+" tvg-logo="https://i.imgur.com/BmJOHDc.png" group-title="Sports & Football",BEIN SPORT 2 UHD+
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260075.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 3 FHD" tvg-logo="https://i.imgur.com/i7vjTkE.png" group-title="Sports & Football",BEIN SPORT 3 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260076.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 3 HD" tvg-logo="https://i.imgur.com/i7vjTkE.png" group-title="Sports & Football",BEIN SPORT 3 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/686364.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 3 UHD" tvg-logo="https://i.imgur.com/i7vjTkE.png" group-title="Sports & Football",BEIN SPORT 3 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260082.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 3 UHD HEVC" tvg-logo="https://i.imgur.com/i7vjTkE.png" group-title="Sports & Football",BEIN SPORT 3 UHD HEVC
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260077.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 4 FHD" tvg-logo="https://i.imgur.com/mMDwBQ4.png" group-title="Sports & Football",BEIN SPORT 4 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260078.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 4 HD" tvg-logo="https://i.imgur.com/mMDwBQ4.png" group-title="Sports & Football",BEIN SPORT 4 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/686365.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 4 UHD" tvg-logo="https://i.imgur.com/mMDwBQ4.png" group-title="Sports & Football",BEIN SPORT 4 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260083.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 4 UHD HEVC" tvg-logo="https://i.imgur.com/mMDwBQ4.png" group-title="Sports & Football",BEIN SPORT 4 UHD HEVC
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260079.ts
+#EXTINF:-1 tvg-name="BEIN SPORT 5 FHD" group-title="Sports & Football",BEIN SPORT 5 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1413595.ts
+#EXTINF:-1 tvg-name="BEIN SPORT MAX 1 FHD" tvg-logo="https://i.imgur.com/nWsBuK6.png" group-title="Sports & Football",BEIN SPORT MAX 1 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260084.ts
+#EXTINF:-1 tvg-name="BEIN SPORT MAX 1 HD" tvg-logo="https://i.imgur.com/nWsBuK6.png" group-title="Sports & Football",BEIN SPORT MAX 1 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/686439.ts
+#EXTINF:-1 tvg-name="BEIN SPORT MAX 2 FHD" tvg-logo="https://i.imgur.com/TN2osJP.png" group-title="Sports & Football",BEIN SPORT MAX 2 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260085.ts
+#EXTINF:-1 tvg-name="EUROSPORT 1 UHD" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports & Football",EUROSPORT 1 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260097.ts
+#EXTINF:-1 tvg-name="EXXEN SPORT 1 HD" group-title="Sports & Football",EXXEN SPORT 1 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/618910.ts
+#EXTINF:-1 tvg-name="EXXEN SPORT 1 HD" group-title="Sports & Football",EXXEN SPORT 1 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/686504.ts
+#EXTINF:-1 tvg-name="EXXEN SPORT 3 HD" group-title="Sports & Football",EXXEN SPORT 3 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/686507.ts
+#EXTINF:-1 tvg-name="EXXEN SPORT 4 HD" group-title="Sports & Football",EXXEN SPORT 4 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1053274.ts
+#EXTINF:-1 tvg-name="EXXEN SPORT 5 HD" group-title="Sports & Football",EXXEN SPORT 5 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1053273.ts
+#EXTINF:-1 tvg-name="EXXEN SPORT 6 HD" group-title="Sports & Football",EXXEN SPORT 6 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1053272.ts
+#EXTINF:-1 tvg-name="EXXEN SPORT 7 HD" group-title="Sports & Football",EXXEN SPORT 7 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1053271.ts
+#EXTINF:-1 tvg-name="EXXEN SPORT 8 HD" group-title="Sports & Football",EXXEN SPORT 8 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1053270.ts
+#EXTINF:-1 tvg-name="FENERBAHÇE TV UHD" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="Sports & Football",FENERBAHÇE TV UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260100.ts
+#EXTINF:-1 tvg-name="HABER TURK SPOR" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Sports & Football",HABER TURK SPOR
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1156422.ts
+#EXTINF:-1 tvg-name="MELTEM TV" tvg-logo="https://i.ibb.co/Fq0ZvYG/meltemtvt.png" group-title="Sports & Football",MELTEM TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/662106.ts
+#EXTINF:-1 tvg-name="S SPORT 1" group-title="Sports & Football",S SPORT 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/683162.ts
+#EXTINF:-1 tvg-name="S SPORT 2" group-title="Sports & Football",S SPORT 2
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/683163.ts
+#EXTINF:-1 tvg-name="S SPORT PLUS HD" group-title="Sports & Football",S SPORT PLUS HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/943835.ts
+#EXTINF:-1 tvg-name="S SPORT PLUS+1" group-title="Sports & Football",S SPORT PLUS+1
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1288110.ts
+#EXTINF:-1 tvg-name="S SPORT PLUS+2" group-title="Sports & Football",S SPORT PLUS+2
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1288111.ts
+#EXTINF:-1 tvg-name="SMART SPORT UHD" group-title="Sports & Football",SMART SPORT UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260087.ts
+#EXTINF:-1 tvg-name="SMART SPORT UHD+" group-title="Sports & Football",SMART SPORT UHD+
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260086.ts
+#EXTINF:-1 tvg-name="TIVIBU SPORT 1 UHD" group-title="Sports & Football",TIVIBU SPORT 1 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260089.ts
+#EXTINF:-1 tvg-name="TIVIBU SPORT 1 UHD+" group-title="Sports & Football",TIVIBU SPORT 1 UHD+
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260088.ts
+#EXTINF:-1 tvg-name="TIVIBU SPORT 2 UHD" group-title="Sports & Football",TIVIBU SPORT 2 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260091.ts
+#EXTINF:-1 tvg-name="TIVIBU SPORT 2 UHD+" group-title="Sports & Football",TIVIBU SPORT 2 UHD+
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260090.ts
+#EXTINF:-1 tvg-name="TIVIBU SPORT 3 UHD" group-title="Sports & Football",TIVIBU SPORT 3 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1035121.ts
+#EXTINF:-1 tvg-name="TIVIBU SPORT 4 UHD" group-title="Sports & Football",TIVIBU SPORT 4 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1060515.ts
+#EXTINF:-1 tvg-name="TIVIBU SPORT UHD" group-title="Sports & Football",TIVIBU SPORT UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1060514.ts
+#EXTINF:-1 tvg-name="TJK TV" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Sports & Football",TJK TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260103.ts
+#EXTINF:-1 tvg-name="TRT SPOR FHD" tvg-logo="https://i.ibb.co/WxD4PLG/trt-spor.png" group-title="Sports & Football",TRT SPOR FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260092.ts
+#EXTINF:-1 tvg-name="TRT SPOR UHD" tvg-logo="https://i.ibb.co/WxD4PLG/trt-spor.png" group-title="Sports & Football",TRT SPOR UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260093.ts
+#EXTINF:-1 tvg-name="TRT SPORT 2 UHD" group-title="Sports & Football",TRT SPORT 2 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/260094.ts
+#EXTINF:-1 tvg-name="L'EQUIPE 1 FHD" group-title="Sports & Football",L'EQUIPE 1 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1069640.ts
+#EXTINF:-1 tvg-name="RMC MECANIC HD" group-title="Sports & Football",RMC MECANIC HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1272907.ts
+#EXTINF:-1 tvg-name="CANAL+ CAN HD" group-title="Sports & Football",CANAL+ CAN HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1338925.ts
+#EXTINF:-1 tvg-name="CANAL+ SPORT UHD" group-title="Sports & Football",CANAL+ SPORT UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543382.ts
+#EXTINF:-1 tvg-name="CANAL+ SPORT" group-title="Sports & Football",CANAL+ SPORT
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543383.ts
+#EXTINF:-1 tvg-name="CANAL+ PL UHD" group-title="Sports & Football",CANAL+ PL UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543384.ts
+#EXTINF:-1 tvg-name="CANAL+ PL" group-title="Sports & Football",CANAL+ PL
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543385.ts
+#EXTINF:-1 tvg-name="RMC SPORT 1 FHD" group-title="Sports & Football",RMC SPORT 1 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543386.ts
+#EXTINF:-1 tvg-name="RMC SPORT 1" group-title="Sports & Football",RMC SPORT 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543387.ts
+#EXTINF:-1 tvg-name="RMC SPORT 2" group-title="Sports & Football",RMC SPORT 2
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543389.ts
+#EXTINF:-1 tvg-name="RMC SPORT 3 LIVE FHD" group-title="Sports & Football",RMC SPORT 3 LIVE FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543390.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 1 UHD" tvg-logo="https://i.imgur.com/b4B4klB.png" group-title="Sports & Football",BEIN SPORTS 1 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543394.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 1" tvg-logo="https://i.imgur.com/b4B4klB.png" group-title="Sports & Football",BEIN SPORTS 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543395.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 2 UHD" tvg-logo="https://i.imgur.com/BmJOHDc.png" group-title="Sports & Football",BEIN SPORTS 2 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543396.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 2" tvg-logo="https://i.imgur.com/BmJOHDc.png" group-title="Sports & Football",BEIN SPORTS 2
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543397.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 3 UHD" tvg-logo="https://i.imgur.com/i7vjTkE.png" group-title="Sports & Football",BEIN SPORTS 3 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543398.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" tvg-logo="https://i.imgur.com/i7vjTkE.png" group-title="Sports & Football",BEIN SPORTS 3
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543399.ts
+#EXTINF:-1 tvg-name="EQUIPE 21" group-title="Sports & Football",EQUIPE 21
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543401.ts
+#EXTINF:-1 tvg-name="AUTOMOTO UHD" group-title="Sports & Football",AUTOMOTO UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543402.ts
+#EXTINF:-1 tvg-name="AUTOMOTO" group-title="Sports & Football",AUTOMOTO
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543403.ts
+#EXTINF:-1 tvg-name="EQUIDIA" group-title="Sports & Football",EQUIDIA
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543405.ts
+#EXTINF:-1 tvg-name="INFOSPORT UHD" group-title="Sports & Football",INFOSPORT UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543408.ts
+#EXTINF:-1 tvg-name="INFOSPORT" group-title="Sports & Football",INFOSPORT
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543409.ts
+#EXTINF:-1 tvg-name="OL TV UHD" group-title="Sports & Football",OL TV UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543410.ts
+#EXTINF:-1 tvg-name="OL TV" group-title="Sports & Football",OL TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543411.ts
+#EXTINF:-1 tvg-name="TRACE SPORTS UHD" group-title="Sports & Football",TRACE SPORTS UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543412.ts
+#EXTINF:-1 tvg-name="EUROSPORT 1 UHD" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports & Football",EUROSPORT 1 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543413.ts
+#EXTINF:-1 tvg-name="EUROSPORT 1" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports & Football",EUROSPORT 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543414.ts
+#EXTINF:-1 tvg-name="EUROSPORT 2 UHD" group-title="Sports & Football",EUROSPORT 2 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543415.ts
+#EXTINF:-1 tvg-name="EUROSPORT 2" group-title="Sports & Football",EUROSPORT 2
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543416.ts
+#EXTINF:-1 tvg-name="SPORTS EN FRANCE UHD" group-title="Sports & Football",SPORTS EN FRANCE UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543417.ts
+#EXTINF:-1 tvg-name="SPORTS EN FRANCE" group-title="Sports & Football",SPORTS EN FRANCE
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543418.ts
+#EXTINF:-1 tvg-name="GOLF+ UHD" group-title="Sports & Football",GOLF+ UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/543421.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 10 UHD" group-title="Sports & Football",BEIN SPORTS MAX 10 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/548745.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 4 UHD" group-title="Sports & Football",BEIN SPORTS MAX 4 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/548746.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 5 UHD" group-title="Sports & Football",BEIN SPORTS MAX 5 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/548747.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 6 UHD" group-title="Sports & Football",BEIN SPORTS MAX 6 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/548748.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 7 UHD" group-title="Sports & Football",BEIN SPORTS MAX 7 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/548749.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 8 UHD" group-title="Sports & Football",BEIN SPORTS MAX 8 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/548750.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 9 UHD" group-title="Sports & Football",BEIN SPORTS MAX 9 UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/548751.ts
+#EXTINF:-1 tvg-name="CANAL+ SPORT FHD" group-title="Sports & Football",CANAL+ SPORT FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/554013.ts
+#EXTINF:-1 tvg-name="CANAL+ PL FHD" group-title="Sports & Football",CANAL+ PL FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/554015.ts
+#EXTINF:-1 tvg-name="INFOSPORT FHD" group-title="Sports & Football",INFOSPORT FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/554018.ts
+#EXTINF:-1 tvg-name="AUTOMOTO FHD" group-title="Sports & Football",AUTOMOTO FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/554020.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 1 FHD" tvg-logo="https://i.imgur.com/b4B4klB.png" group-title="Sports & Football",BEIN SPORTS 1 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/554021.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 2 FHD" tvg-logo="https://i.imgur.com/BmJOHDc.png" group-title="Sports & Football",BEIN SPORTS 2 FHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/554022.ts
+
+
+
 #EXTINF:-1 tvg-name="TSN 1" tvg-logo="https://raw.githubusercontent.com/dtv-history/Live-TV/main/Logos/TSN1.png" group-title="Sports & Football",TSN 1
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
