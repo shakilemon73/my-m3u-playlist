@@ -1,7 +1,7 @@
 {
   "versionCode": 10,
   "versionName": "1.8",
-  "apkUrl": "https://github.com/shakilemon73/my-m3u-playlist/blob/main/releases/download/app-release.apk",
+  "apkUrl": "https://github.com/shakilemon73/my-m3u-playlist/raw/refs/heads/main/releases/download/app-release.apk",
   "releaseNotes": "Added backend-controlled broadcast brand watermark and improved playlist category preservation.",
   "minRequiredVersionCode": 1,
   "forceUpdate": false,
