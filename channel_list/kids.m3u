@@ -1,99 +1,405 @@
 #EXTM3U
 
-#EXTM3U name="Kids"
-#EXTINF:-1 tvg-name="UNIVERSAL KIDS WEST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/West_color_logo.png" group-title="AM | USA | KIDS ",UNIVERSAL KIDS WEST HD
+#EXTINF:-1 tvg-name="KIDS - METV TOONS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/me-tv-toons-us.png" group-title="|NA| USA KIDS",KIDS - METV TOONS
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71674.ts
-#EXTINF:-1 tvg-name="UNIVERSAL KIDS HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Universal_Kids_2019_Logo.svg/960px-Universal_Kids_2019_Logo.svg.png" group-title="AM | USA | KIDS ",UNIVERSAL KIDS HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/1330571.ts
+#EXTINF:-1 tvg-name="KIDS - ABC SPARK HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/abc-spark-hd-ca.png" group-title="|NA| USA KIDS",KIDS - ABC SPARK HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/494712.ts
-#EXTINF:-1 tvg-name="NICK JR WEST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/West_color_logo.png" group-title="AM | USA | KIDS ",NICK JR WEST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479208.ts
+#EXTINF:-1 tvg-name="KIDS - BABY FIRST HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/baby-first-tv-us.png" group-title="|NA| USA KIDS",KIDS - BABY FIRST HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/1032487.ts
-#EXTINF:-1 tvg-name="NICK TOONS WEST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/West_color_logo.png" group-title="AM | USA | KIDS ",NICK TOONS WEST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479209.ts
+#EXTINF:-1 tvg-name="KIDS - BABY TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/baby-tv-us.png" group-title="|NA| USA KIDS",KIDS - BABY TV HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/1032489.ts
-#EXTINF:-1 tvg-name="DISNEY JR EAST HD" group-title="AM | USA | KIDS ",DISNEY JR EAST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479210.ts
+#EXTINF:-1 tvg-name="KIDS - BOOMERANG HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/boomerang-hd-us.png" group-title="|NA| USA KIDS",KIDS - BOOMERANG HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/1032490.ts
-#EXTINF:-1 tvg-name="DISNEY CHANNEL EAST HD" group-title="AM | USA | KIDS ",DISNEY CHANNEL EAST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479211.ts
+#EXTINF:-1 tvg-name="KIDS - CARTOON NETWORK EAST HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/cartoon-network-hd-us.png" group-title="|NA| USA KIDS",KIDS - CARTOON NETWORK EAST HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/1032491.ts
-#EXTINF:-1 tvg-name="PAW PATROL HD" group-title="AM | USA | KIDS ",PAW PATROL HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479212.ts
+#EXTINF:-1 tvg-name="KIDS - CARTOON NETWORK WEST HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/cartoon-network-hd-us.png" group-title="|NA| USA KIDS",KIDS - CARTOON NETWORK WEST HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/1085328.ts
-#EXTINF:-1 tvg-name="RELIGIOUS 3ABN KIDS HD" tvg-logo="https://i.imgur.com/z3npqO1.png" group-title="AM | USA | KIDS ",RELIGIOUS 3ABN KIDS HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479213.ts
+#EXTINF:-1 tvg-name="KIDS - CBEEBIES HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-cbeebies-uk.png" group-title="|NA| USA KIDS",KIDS - CBEEBIES HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/1322598.ts
-#EXTINF:-1 tvg-name="DISNEY XD HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f6/DisneyXD_2009.svg" group-title="AM | USA | KIDS ",DISNEY XD HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479214.ts
+#EXTINF:-1 tvg-name="KIDS - COMEDY CENTRAL EXTRA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/comedy-central-extra-uk.png" group-title="|NA| USA KIDS",KIDS - COMEDY CENTRAL EXTRA
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/494705.ts
-#EXTINF:-1 tvg-name="CARTOONITO ES HD" group-title="AM | USA | KIDS ",CARTOONITO ES HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479215.ts
+#EXTINF:-1 tvg-name="KIDS - COMEDY CENTRAL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/comedy-central-hd-us.png" group-title="|NA| USA KIDS",KIDS - COMEDY CENTRAL HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/494707.ts
-#EXTINF:-1 tvg-name="FILMRISE KIDS HD" tvg-logo="https://i.imgur.com/XkSR66q.png" group-title="AM | USA | KIDS ",FILMRISE KIDS HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479216.ts
+#EXTINF:-1 tvg-name="KIDS - DISNEY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/disney-channel-hd-us.png" group-title="|NA| USA KIDS",KIDS - DISNEY CHANNEL HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/494710.ts
-#EXTINF:-1 tvg-name="STARZ KIDS AND FAMILY HD" group-title="AM | USA | KIDS ",STARZ KIDS AND FAMILY HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479217.ts
+#EXTINF:-1 tvg-name="KIDS - DISNEY CHANNEL WEST HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/disney-channel-hd-us.png" group-title="|NA| USA KIDS",KIDS - DISNEY CHANNEL WEST HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/494713.ts
-#EXTINF:-1 tvg-name="DISNEY CHANNEL HD" tvg-logo="https://i.imgur.com/n0t2B3Z.png" group-title="AM | USA | KIDS ",DISNEY CHANNEL HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479218.ts
+#EXTINF:-1 tvg-name="KIDS - DISNEY JR EAST HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-jr-us.png" group-title="|NA| USA KIDS",KIDS - DISNEY JR EAST HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/494886.ts
-#EXTINF:-1 tvg-name="TEEN NICK SD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Nick.png" group-title="AM | USA | KIDS ",TEEN NICK SD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479219.ts
+#EXTINF:-1 tvg-name="KIDS - DISNEY XD EAST HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/disney-xd-hd-us.png" group-title="|NA| USA KIDS",KIDS - DISNEY XD EAST HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71312.ts
-#EXTINF:-1 tvg-name="BABY FIRST TV HD" tvg-logo="https://i.imgur.com/osTQLED.png" group-title="AM | USA | KIDS ",BABY FIRST TV HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479220.ts
+#EXTINF:-1 tvg-name="KIDS - DISNEY XD HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/disney-xd-hd-us.png" group-title="|NA| USA KIDS",KIDS - DISNEY XD HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71459.ts
-#EXTINF:-1 tvg-name="NICKELODEON WEST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/West_color_logo.png" group-title="AM | USA | KIDS ",NICKELODEON WEST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479221.ts
+#EXTINF:-1 tvg-name="KIDS - FAMILY CHRGD" group-title="|NA| USA KIDS",KIDS - FAMILY CHRGD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/1032486.ts
-#EXTINF:-1 tvg-name="NICK HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Nick.png" group-title="AM | USA | KIDS ",NICK HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479222.ts
+#EXTINF:-1 tvg-name="KIDS - FAMILY EAST" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/family-ca.png" group-title="|NA| USA KIDS",KIDS - FAMILY EAST
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71465.ts
-#EXTINF:-1 tvg-name="NICK JR HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Nick%20Jr.png" group-title="AM | USA | KIDS ",NICK JR HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479223.ts
+#EXTINF:-1 tvg-name="KIDS - FAMILY JR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/family-jr-ca.png" group-title="|NA| USA KIDS",KIDS - FAMILY JR
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71467.ts
-#EXTINF:-1 tvg-name="CARTOON NETWORK EAST HD" group-title="AM | USA | KIDS ",CARTOON NETWORK EAST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479224.ts
+#EXTINF:-1 tvg-name="KIDS - FAMILY WEST" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/family-ca.png" group-title="|NA| USA KIDS",KIDS - FAMILY WEST
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71469.ts
-#EXTINF:-1 tvg-name="DISNEY JR WEST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/West_color_logo.png" group-title="AM | USA | KIDS ",DISNEY JR WEST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479225.ts
+#EXTINF:-1 tvg-name="KIDS - JIM JAM" group-title="|NA| USA KIDS",KIDS - JIM JAM
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71471.ts
-#EXTINF:-1 tvg-name="CARTOON NETWORK WEST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/West_color_logo.png" group-title="AM | USA | KIDS ",CARTOON NETWORK WEST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479226.ts
+#EXTINF:-1 tvg-name="KIDS - JUNIOR" group-title="|NA| USA KIDS",KIDS - JUNIOR
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71475.ts
-#EXTINF:-1 tvg-name="DISNEY CHANNEL WEST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/West_color_logo.png" group-title="AM | USA | KIDS ",DISNEY CHANNEL WEST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479227.ts
+#EXTINF:-1 tvg-name="KIDS - NICKELODEON HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nickelodeon-us.png" group-title="|NA| USA KIDS",KIDS - NICKELODEON HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71476.ts
-#EXTINF:-1 tvg-name="DISNEY JR HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="AM | USA | KIDS ",DISNEY JR HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479229.ts
+#EXTINF:-1 tvg-name="KIDS - NICK JR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nick-jr-us.png" group-title="|NA| USA KIDS",KIDS - NICK JR HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71478.ts
-#EXTINF:-1 tvg-name="DISNEY XD EAST HD" group-title="AM | USA | KIDS ",DISNEY XD EAST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479230.ts
+#EXTINF:-1 tvg-name="KIDS - NICK TOONS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nick-toons-us.png" group-title="|NA| USA KIDS",KIDS - NICK TOONS HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71479.ts
-#EXTINF:-1 tvg-name="BABY TV SD" group-title="AM | USA | KIDS ",BABY TV SD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479231.ts
+#EXTINF:-1 tvg-name="KIDS - PBS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/pbs-hd-us.png" group-title="|NA| USA KIDS",KIDS - PBS HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71481.ts
-#EXTINF:-1 tvg-name="KIDS" tvg-logo="https://i.imgur.com/XkSR66q.png" group-title="AM | USA | KIDS ",KIDS
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479232.ts
+#EXTINF:-1 tvg-name="KIDS - PBS KIDS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pbs-kids-dot-icon-us.png" group-title="|NA| USA KIDS",KIDS - PBS KIDS
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/34868.ts
-#EXTINF:-1 tvg-name="TEENNICK HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png" group-title="AM | USA | KIDS ",TEENNICK HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479233.ts
+#EXTINF:-1 tvg-name="KIDS - TEEN NICK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/teen-nick-us.png" group-title="|NA| USA KIDS",KIDS - TEEN NICK
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/494715.ts
-#EXTINF:-1 tvg-name="DISNEY XD WEST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/West_color_logo.png" group-title="AM | USA | KIDS ",DISNEY XD WEST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479234.ts
+#EXTINF:-1 tvg-name="KIDS - TREEHOUSE" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/treehouse-ca.png" group-title="|NA| USA KIDS",KIDS - TREEHOUSE
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71470.ts
-#EXTINF:-1 tvg-name="BOOMERANG HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="AM | USA | KIDS ",BOOMERANG HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479235.ts
+#EXTINF:-1 tvg-name="KIDS - UNIVERSAL KIDS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/universal-kids-us.png" group-title="|NA| USA KIDS",KIDS - UNIVERSAL KIDS HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71482.ts
-#EXTINF:-1 tvg-name="NICK TOONS UHD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5f/The_Family_Channel_Logo.png" group-title="AM | USA | KIDS ",NICK TOONS UHD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479236.ts
+#EXTINF:-1 tvg-name="KIDS - YTV EAST" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ytv-ca.png" group-title="|NA| USA KIDS",KIDS - YTV EAST
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/71461.ts
-#EXTINF:-1 tvg-name="TEEN NICK WEST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/West_color_logo.png" group-title="AM | USA | KIDS ",TEEN NICK WEST HD
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479237.ts
+#EXTINF:-1 tvg-name="KIDS - YTV WEST" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ytv-ca.png" group-title="|NA| USA KIDS",KIDS - YTV WEST
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-http://vca.easy747.com/live/93653542FAAC/3186163D9743/1032488.ts
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/479238.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 10" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 10
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947702.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 9" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 9
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947703.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 8" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 8
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947704.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 7" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 7
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947705.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 6" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 6
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947706.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 5" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 5
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947707.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 4" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 4
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947708.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 3" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 3
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947709.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 2" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 2
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947710.ts
+#EXTINF:-1 tvg-name="UK - CHU CHU TV 1" group-title="|UK| 24/7 KIDS",UK - CHU CHU TV 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947711.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 12" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 12
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947712.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 11" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 11
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947713.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 10" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 10
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947714.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 9" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 9
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947715.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 8" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 8
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947716.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 7" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 7
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947717.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 6" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 6
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947718.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 5" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 5
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947719.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 4" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 4
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947720.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 3" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 3
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947721.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 2" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 2
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947722.ts
+#EXTINF:-1 tvg-name="UK - 24/7 KIDS 1" group-title="|UK| 24/7 KIDS",UK - 24/7 KIDS 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947723.ts
+#EXTINF:-1 tvg-name="UK - DAVE & AVA HD" group-title="|UK| 24/7 KIDS",UK - DAVE & AVA HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947724.ts
+#EXTINF:-1 tvg-name="UK -  THUNDERCATS" group-title="|UK| 24/7 KIDS",UK -  THUNDERCATS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947725.ts
+#EXTINF:-1 tvg-name="UK - SIMPSONS" group-title="|UK| 24/7 KIDS",UK - SIMPSONS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947726.ts
+#EXTINF:-1 tvg-name="UK - THE GARFIELD SHOW" group-title="|UK| 24/7 KIDS",UK - THE GARFIELD SHOW
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947727.ts
+#EXTINF:-1 tvg-name="UK - THE PINK PANTHER" group-title="|UK| 24/7 KIDS",UK - THE PINK PANTHER
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947728.ts
+#EXTINF:-1 tvg-name="UK - TMNT" group-title="|UK| 24/7 KIDS",UK - TMNT
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947729.ts
+#EXTINF:-1 tvg-name="UK - TOM AND JERRY" group-title="|UK| 24/7 KIDS",UK - TOM AND JERRY
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947730.ts
+#EXTINF:-1 tvg-name="UK - TOY STORY" group-title="|UK| 24/7 KIDS",UK - TOY STORY
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947731.ts
+#EXTINF:-1 tvg-name="UK - TRANSFORMERS CARTOONS" group-title="|UK| 24/7 KIDS",UK - TRANSFORMERS CARTOONS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947732.ts
+#EXTINF:-1 tvg-name="UK - X-MEN CARTOONS" group-title="|UK| 24/7 KIDS",UK - X-MEN CARTOONS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947733.ts
+#EXTINF:-1 tvg-name="UK - FAMILY GUY" group-title="|UK| 24/7 KIDS",UK - FAMILY GUY
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947734.ts
+#EXTINF:-1 tvg-name="UK - MR BEAN" group-title="|UK| 24/7 KIDS",UK - MR BEAN
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947735.ts
+#EXTINF:-1 tvg-name="UK - RICK AND MORTY" group-title="|UK| 24/7 KIDS",UK - RICK AND MORTY
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947736.ts
+#EXTINF:-1 tvg-name="UK - SHE-RA: PRINCESS OF POWER" group-title="|UK| 24/7 KIDS",UK - SHE-RA: PRINCESS OF POWER
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947737.ts
+#EXTINF:-1 tvg-name="UK - SCOOBY-DOO CLASSIC" group-title="|UK| 24/7 KIDS",UK - SCOOBY-DOO CLASSIC
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947738.ts
+#EXTINF:-1 tvg-name="UK - SPIDERMAN" group-title="|UK| 24/7 KIDS",UK - SPIDERMAN
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947739.ts
+#EXTINF:-1 tvg-name="UK - SPONGEBOB SQUARE PANTS" group-title="|UK| 24/7 KIDS",UK - SPONGEBOB SQUARE PANTS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947740.ts
+#EXTINF:-1 tvg-name="UK - KUNG FU PANDA" group-title="|UK| 24/7 KIDS",UK - KUNG FU PANDA
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947741.ts
+#EXTINF:-1 tvg-name="UK - SUPER WINGS" group-title="|UK| 24/7 KIDS",UK - SUPER WINGS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947742.ts
+#EXTINF:-1 tvg-name="UK - TEEN TITANS GO!" group-title="|UK| 24/7 KIDS",UK - TEEN TITANS GO!
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947743.ts
+#EXTINF:-1 tvg-name="UK - THE BATMAN" group-title="|UK| 24/7 KIDS",UK - THE BATMAN
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947744.ts
+#EXTINF:-1 tvg-name="UK - THE FLINTSTONES" group-title="|UK| 24/7 KIDS",UK - THE FLINTSTONES
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947745.ts
+#EXTINF:-1 tvg-name="UK - PAW PATROL" group-title="|UK| 24/7 KIDS",UK - PAW PATROL
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947746.ts
+#EXTINF:-1 tvg-name="UK - PEPPA PIG" group-title="|UK| 24/7 KIDS",UK - PEPPA PIG
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947747.ts
+#EXTINF:-1 tvg-name="UK - THE SMURFS" group-title="|UK| 24/7 KIDS",UK - THE SMURFS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947748.ts
+#EXTINF:-1 tvg-name="UK - PINKY AND THE BRAIN" group-title="|UK| 24/7 KIDS",UK - PINKY AND THE BRAIN
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947749.ts
+#EXTINF:-1 tvg-name="UK| PJ MASKS" group-title="|UK| 24/7 KIDS",UK| PJ MASKS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947750.ts
+#EXTINF:-1 tvg-name="UK - POKEMON" group-title="|UK| 24/7 KIDS",UK - POKEMON
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947751.ts
+#EXTINF:-1 tvg-name="UK - POPEYE" group-title="|UK| 24/7 KIDS",UK - POPEYE
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947752.ts
+#EXTINF:-1 tvg-name="UK - PUPPY DOG PALS" group-title="|UK| 24/7 KIDS",UK - PUPPY DOG PALS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947753.ts
+#EXTINF:-1 tvg-name="UK - RUGRATS" group-title="|UK| 24/7 KIDS",UK - RUGRATS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947754.ts
+#EXTINF:-1 tvg-name="UK -  SPONGEBOB SQUAREPANTS" group-title="|UK| 24/7 KIDS",UK -  SPONGEBOB SQUAREPANTS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947755.ts
+#EXTINF:-1 tvg-name="UK -  SCOOBY-DOO" group-title="|UK| 24/7 KIDS",UK -  SCOOBY-DOO
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947756.ts
+#EXTINF:-1 tvg-name="UK -  DREAMWORKS" group-title="|UK| 24/7 KIDS",UK -  DREAMWORKS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947757.ts
+#EXTINF:-1 tvg-name="UK -  DUCK TALES" group-title="|UK| 24/7 KIDS",UK -  DUCK TALES
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947758.ts
+#EXTINF:-1 tvg-name="UK -  ELENA OF AVALOR" group-title="|UK| 24/7 KIDS",UK -  ELENA OF AVALOR
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947759.ts
+#EXTINF:-1 tvg-name="UK -  THE PJS" group-title="|UK| 24/7 KIDS",UK -  THE PJS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947760.ts
+#EXTINF:-1 tvg-name="UK -  LITTLE EINSTEINS" group-title="|UK| 24/7 KIDS",UK -  LITTLE EINSTEINS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947761.ts
+#EXTINF:-1 tvg-name="UK -  LOONEY TUNES" group-title="|UK| 24/7 KIDS",UK -  LOONEY TUNES
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947762.ts
+#EXTINF:-1 tvg-name="UK -  MARVEL AVENGERS ASSEMBLE" group-title="|UK| 24/7 KIDS",UK -  MARVEL AVENGERS ASSEMBLE
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947763.ts
+#EXTINF:-1 tvg-name="UK -  MICKEY MOUSE CLUBHOUSE" group-title="|UK| 24/7 KIDS",UK -  MICKEY MOUSE CLUBHOUSE
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947764.ts
+#EXTINF:-1 tvg-name="UK -  MUPPET BABIES SHOW" group-title="|UK| 24/7 KIDS",UK -  MUPPET BABIES SHOW
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947765.ts
+#EXTINF:-1 tvg-name="UK -  MY LITTLE PONY" group-title="|UK| 24/7 KIDS",UK -  MY LITTLE PONY
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947766.ts
+#EXTINF:-1 tvg-name="UK -  ADVENTURE TIME" group-title="|UK| 24/7 KIDS",UK -  ADVENTURE TIME
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947767.ts
+#EXTINF:-1 tvg-name="UK -  AVATAR" group-title="|UK| 24/7 KIDS",UK -  AVATAR
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947768.ts
+#EXTINF:-1 tvg-name="UK -  BATMAN THE ANIMATED SERIES" group-title="|UK| 24/7 KIDS",UK -  BATMAN THE ANIMATED SERIES
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947769.ts
+#EXTINF:-1 tvg-name="UK -  BLAZE AND THE MONSTER MACHINES" group-title="|UK| 24/7 KIDS",UK -  BLAZE AND THE MONSTER MACHINES
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/947770.ts
 
 #EXTINF:-1 tvg-id="Boomerang.us" tvg-name="Boomerang" tvg-logo="https://raw.githubusercontent.com/dtv-history/Live-TV/main/Logos/Boomerang.png" group-title="USA - Kids",Boomerang
 http://cord-cutter.net:8080/live/parks@prudent.com/0314@8162/14741.ts

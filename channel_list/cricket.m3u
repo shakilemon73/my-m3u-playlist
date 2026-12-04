@@ -1,4 +1,98 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-name="SKY SPORT 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/new-zealand/sky-sport-1-nz.png" group-title="cricket",SKY SPORT 1 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/689432.ts
+#EXTINF:-1 tvg-name="STAR SPORTS HINDI 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-1-hindi-in.png" group-title="cricket",STAR SPORTS HINDI 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/689568.ts
+#EXTINF:-1 tvg-name="STAR SPORTS 1 HINDI HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-1-hindi-in.png" group-title="cricket",STAR SPORTS 1 HINDI HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/689569.ts
+#EXTINF:-1 tvg-name="ASTRO CRICKET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/malaysia/astro-cricket-my.png" group-title="cricket",ASTRO CRICKET HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/689570.ts
+#EXTINF:-1 tvg-name="PTV SPORTS HD" group-title="cricket",PTV SPORTS HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/689571.ts
+#EXTINF:-1 tvg-name="WILLOW CRICKET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="cricket",WILLOW CRICKET HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/689572.ts
+#EXTINF:-1 tvg-name="SKY SPORTS CRICKET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png" group-title="cricket",SKY SPORTS CRICKET HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/689573.ts
+#EXTINF:-1 tvg-name="A SPORTS HD" group-title="cricket",A SPORTS HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/689574.ts
+#EXTINF:-1 tvg-name="SKY SPORTS CRICKET 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png" group-title="cricket",SKY SPORTS CRICKET 5
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741852.ts
+#EXTINF:-1 tvg-name="SKY SPORTS CRICKET 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png" group-title="cricket",SKY SPORTS CRICKET 4
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741853.ts
+#EXTINF:-1 tvg-name="SKY SPORTS CRICKET 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png" group-title="cricket",SKY SPORTS CRICKET 3
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741854.ts
+#EXTINF:-1 tvg-name="SKY SPORTS CRICKET 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png" group-title="cricket",SKY SPORTS CRICKET 2
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741855.ts
+#EXTINF:-1 tvg-name="SKY SPORTS CRICKET 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png" group-title="cricket",SKY SPORTS CRICKET 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741856.ts
+#EXTINF:-1 tvg-name="SKY SPORTS CRICKET UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png" group-title="cricket",SKY SPORTS CRICKET UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741857.ts
+#EXTINF:-1 tvg-name="SUPERSPORT CRICKET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/supersport-cricket-za.png" group-title="cricket",SUPERSPORT CRICKET HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741858.ts
+#EXTINF:-1 tvg-name="ASTRO CRICKET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/malaysia/astro-cricket-my.png" group-title="cricket",ASTRO CRICKET HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741859.ts
+#EXTINF:-1 tvg-name="WILLOW CRICKET EXTRA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-xtra-us.png" group-title="cricket",WILLOW CRICKET EXTRA HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741860.ts
+#EXTINF:-1 tvg-name="WILLOW CRICKET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="cricket",WILLOW CRICKET HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741861.ts
+#EXTINF:-1 tvg-name="WILLOW CRICKET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="cricket",WILLOW CRICKET HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741862.ts
+#EXTINF:-1 tvg-name="WILLOW CRICKET UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="cricket",WILLOW CRICKET UHD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741863.ts
+#EXTINF:-1 tvg-name="ATN CRICKET PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/atn-cricket-plus-ca.png" group-title="cricket",ATN CRICKET PLUS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/741865.ts
+#EXTINF:-1 tvg-name="SONY TEN 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-1-hd-in.png" group-title="cricket",SONY TEN 1 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/807928.ts
+#EXTINF:-1 tvg-name="SONY TEN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-3-hd-in.png" group-title="cricket",SONY TEN 3 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
+#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
+http://line.dndnscloud.ru/live/f956994304/de7dd50f24/807930.ts
+
 #EXTINF:-1 tvg-name="Star Sports 1" tvg-logo="https://dtil.tmsimg.com/assets/s143837_ld_h15_aa.png?lock=720x540" group-title="cricket",Star Sports 1
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 http://31.43.191.125:8080/live/VIP011091765297528157/44a3abb7244d/7340.ts
