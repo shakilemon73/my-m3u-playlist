@@ -403,6 +403,7 @@ http://line.dndnscloud.ru/live/f956994304/de7dd50f24/554022.ts
 
 
 
+#EXTM3U name="Pasted Playlist"
 #EXTINF:-1 tvg-name="TSN 1" tvg-logo="https://raw.githubusercontent.com/dtv-history/Live-TV/main/Logos/TSN1.png" group-title="Sports & Football",TSN 1
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
@@ -431,46 +432,18 @@ http://doubleclicktv.live/live/Jessica123/Jessica123/276755.ts
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
 http://187.245.231.227:8000/play/a0vc
-#EXTINF:-1 tvg-name="Fuji TV (Primehome) (Japón)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Fuji_TV_logo.svg/512px-Fuji_TV_logo.svg.png" group-title="Sports & Football",Fuji TV (Primehome) (Japón)
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-https://fujitv4.mov3.co/hls/fujitv.m3u8
-#EXTINF:-1 tvg-name="GEN (Paraguay)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/GEN_Paraguay_logo.svg/512px-GEN_Paraguay_logo.svg.png" group-title="Sports & Football",GEN (Paraguay)
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-http://200.85.51.158:64333/play/a001
 #EXTINF:-1 tvg-name="La 1 (España)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/La_1_TVE_logo.svg/512px-La_1_TVE_logo.svg.png" group-title="Sports & Football",La 1 (España)
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
 http://213.97.163.175:4022/udp/239.10.20.5:1234
-#EXTINF:-1 tvg-name="NHK G HD (Japón)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/NHK_General_TV_logo.svg/512px-NHK_General_TV_logo.svg.png" group-title="Sports & Football",NHK G HD (Japón)
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-https://nhk4.mov3.co/hls/nhk.m3u8
 #EXTINF:-1 tvg-name="NTV (Japón)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Nippon_TV_logo.svg/512px-Nippon_TV_logo.svg.png" group-title="Sports & Football",NTV (Japón)
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd03&isp=7&bind=0&uin=201829&playseek=0&timestamp=1732772996&sign=9646a534ad6906c18eb09c5322f156f80622179c0ca0f69da4d4ba2850ad7838
-#EXTINF:-1 tvg-name="Rai 1 4K (Italia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Rai_1_logo_2016.svg/512px-Rai_1_logo_2016.svg.png" group-title="Sports & Football",Rai 1 4K (Italia)
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-https://mynettv.duckdns.org/stream/channelid/1539667822?profile=pass
 #EXTINF:-1 tvg-name="Telemundo (Puerto Rico)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Telemundo_logo.svg/512px-Telemundo_logo.svg.png" group-title="Sports & Football",Telemundo (Puerto Rico)
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-#EXTINF:-1 tvg-name="Telemundo Miami (Estados Unidos)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Telemundo_logo.svg/512px-Telemundo_logo.svg.png" group-title="Sports & Football",Telemundo Miami (Estados Unidos)
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-http://132.255.210.69:9000/play/a06i/index.m3u8
-#EXTINF:-1 tvg-name="Trece (Paraguay)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Trece_Paraguay_logo.svg/512px-Trece_Paraguay_logo.svg.png" group-title="Sports & Football",Trece (Paraguay)
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-http://200.85.51.158:64333/play/a049
-#EXTINF:-1 tvg-name="Unicanal (Paraguay)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Unicanal_logo.svg/512px-Unicanal_logo.svg.png" group-title="Sports & Football",Unicanal (Paraguay)
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-http://200.85.51.158:64333/play/a04a
 #EXTINF:-1 tvg-name="ESPN1 (Latin America)" tvg-logo="https://static.vecteezy.com/system/resources/previews/027/127/453/non_2x/espn-logo-espn-icon-transparent-free-png.png" group-title="Sports & Football",ESPN1 (Latin America)
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
@@ -479,10 +452,6 @@ http://38.19.41.143:8000/play/a04r/index.m3u8
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
 http://38.19.41.143:8000/play/a04q/index.m3u8
-#EXTINF:-1 tvg-name="FOX Sports" group-title="Sports & Football",FOX Sports
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a74b8e1e22a61737979c6bf/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28f173-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=46a3b8ff-5a4a-4952-bb4d-9461224acd54&checkedby:iptvcat.com
 #EXTINF:-1 tvg-name="DD Sports" group-title="Sports & Football",DD Sports
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
@@ -495,18 +464,6 @@ http://tv.tuva.ru/machtv/index.m3u8
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
 https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
-#EXTINF:-1 tvg-name="Qazsport (Kazajistán)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Qazsport_logo.svg/512px-Qazsport_logo.svg.png" group-title="Sports & Football",Qazsport (Kazajistán)
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-http://stream.mcquack.net/72/index.m3u8
-#EXTINF:-1 tvg-name="Red Bull TV" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/red-bull-tv-logo-png-transparent.png" group-title="Sports & Football",Red Bull TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
-#EXTINF:-1 tvg-name="Star Sports 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Star_Sports_1_HD.png/1280px-Star_Sports_1_HD.png" group-title="Sports & Football",Star Sports 1 HD
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-http://41.205.93.154/STARSPORTS1/index.m3u8
 #EXTINF:-1 tvg-name="TSN 1 (Canadá)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/TSN_logo.svg/512px-TSN_logo.svg.png" group-title="Sports & Football",TSN 1 (Canadá)
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
@@ -515,14 +472,6 @@ http://85.237.89.160:9590/usa-s/TSN-HD-1/index.m3u8
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
 http://85.237.89.160:9590/usa-s/TSN4/index.m3u8
-#EXTINF:-1 tvg-name="Sky Sports Football" tvg-logo="https://i.ibb.co/WcCrBqx/sky-football.png" group-title="Sports & Football",Sky Sports Football
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-https://xemzi.short.gy/2000003
-#EXTINF:-1 tvg-name="Sky Sports Racing" tvg-logo="https://i.ibb.co/Hnp1hBz/sky-racing.png" group-title="Sports & Football",Sky Sports Racing
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-https://xemzi.short.gy/2000010
 #EXTINF:-1 tvg-name="ACC Network" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s111871_dark_360w_270h.png" group-title="Sports & Football",ACC Network
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
@@ -535,10 +484,6 @@ http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
-#EXTINF:-1 tvg-name="ACC Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/ACC_Network_ESPN_logo.svg/1280px-ACC_Network_ESPN_logo.svg.png" group-title="Sports & Football",ACC Network
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-http://cord-cutter.net:8080/live/parks@prudent.com/0314@8162/9273.ts
 #EXTINF:-1 tvg-name="Big Ten Network" tvg-logo="https://static.vecteezy.com/system/resources/previews/027/127/453/non_2x/espn-logo-espn-icon-transparent-free-png.png" group-title="Sports & Football",Big Ten Network
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
@@ -563,10 +508,6 @@ http://cord-cutter.net:8080/live/parks@prudent.com/0314@8162/2210.ts
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
 http://fortv.cc:8080/live/parks@prudent.com/0314@8162/1846.ts
-#EXTINF:-1 tvg-name="NBA TV" tvg-logo="https://image.pngaaa.com/566/233566-middle.png" group-title="Sports & Football",NBA TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
-#EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
-http://kstv.us:8080/live/Mondomatt/7892703068/22501.ts
 #EXTINF:-1 tvg-name="NFL Network" tvg-logo="https://w7.pngwing.com/pngs/367/175/png-transparent-nfl-preseason-nfl-network-television-logo-bet-television-text-trademark.png" group-title="Sports & Football",NFL Network
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
