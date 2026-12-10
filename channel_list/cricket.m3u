@@ -1,6 +1,5 @@
 #EXTM3U
 
-#EXTM3U name="Pasted Playlist"
 #EXTINF:-1 tvg-name="SKY SPORT 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/new-zealand/sky-sport-1-nz.png" group-title="cricket",SKY SPORT 1 HD
 #EXTVLCOPT:http-user-agent=VLC/3.0.18 LibVLC/3.0.18
 #EXTHTTP:{"User-Agent":"VLC/3.0.18 LibVLC/3.0.18"}
